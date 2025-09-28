@@ -1,0 +1,14 @@
+C:\Users\Guillermo\source\repos\PreParcialObjetos\PreParcialObjetos\obj\Debug\net8.0\PreParcialObjetos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Guillermo\source\repos\PreParcialObjetos\PreParcialObjetos\obj\Debug\net8.0\PreParcialObjetos.AssemblyInfoInputs.cache
+C:\Users\Guillermo\source\repos\PreParcialObjetos\PreParcialObjetos\obj\Debug\net8.0\PreParcialObjetos.AssemblyInfo.cs
+C:\Users\Guillermo\source\repos\PreParcialObjetos\PreParcialObjetos\obj\Debug\net8.0\PreParcialObjetos.csproj.CoreCompileInputs.cache
+C:\Users\Guillermo\source\repos\PreParcialObjetos\PreParcialObjetos\bin\Debug\net8.0\PreParcialObjetos.exe
+C:\Users\Guillermo\source\repos\PreParcialObjetos\PreParcialObjetos\bin\Debug\net8.0\PreParcialObjetos.deps.json
+C:\Users\Guillermo\source\repos\PreParcialObjetos\PreParcialObjetos\bin\Debug\net8.0\PreParcialObjetos.runtimeconfig.json
+C:\Users\Guillermo\source\repos\PreParcialObjetos\PreParcialObjetos\bin\Debug\net8.0\PreParcialObjetos.dll
+C:\Users\Guillermo\source\repos\PreParcialObjetos\PreParcialObjetos\bin\Debug\net8.0\PreParcialObjetos.pdb
+C:\Users\Guillermo\source\repos\PreParcialObjetos\PreParcialObjetos\obj\Debug\net8.0\PreParcialObjetos.dll
+C:\Users\Guillermo\source\repos\PreParcialObjetos\PreParcialObjetos\obj\Debug\net8.0\refint\PreParcialObjetos.dll
+C:\Users\Guillermo\source\repos\PreParcialObjetos\PreParcialObjetos\obj\Debug\net8.0\PreParcialObjetos.pdb
+C:\Users\Guillermo\source\repos\PreParcialObjetos\PreParcialObjetos\obj\Debug\net8.0\PreParcialObjetos.genruntimeconfig.cache
+C:\Users\Guillermo\source\repos\PreParcialObjetos\PreParcialObjetos\obj\Debug\net8.0\ref\PreParcialObjetos.dll
